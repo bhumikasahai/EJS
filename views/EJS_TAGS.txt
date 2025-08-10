@@ -1,0 +1,17 @@
+<%=  variable    %>  :- JS output
+variable- name,age,etc.
+
+
+<%   console.log("Hello")     %>       :-  JS execute
+
+
+<%-  <h1>Hello</h1>  %>          :- Render HTML
+
+
+<% % % %>             :- Show  <% or  %> , i.e EJS Tags
+
+
+<%#   It is a comment %>  :- Cooments / Stop Execution
+
+
+<%-include  ("header.ejs")   %>      :- Insert another EJS File 
